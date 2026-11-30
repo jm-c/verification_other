@@ -1,6 +1,7 @@
     Update history and content of "MITgcm/verification_other"
     =================================================================
 
+checkpoint69t (2026/11/30) synchronised with main MITgcm code.
   - post PR #1009 (fix pkg/streamice metric-terms): update reference output
     of exp. shelfice_remeshing (that run streamice on lat-lon grid).
 
